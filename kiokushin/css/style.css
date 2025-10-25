@@ -1,0 +1,381 @@
+/* Основные цвета:
+   Серый: #4A4A4A (темно-серый для текста и фона)
+   Темно-желтый: #B8860B (для кнопок и акцентов)
+   Бордовый: #800020 (для заголовков и выделений)
+   Дополнительные: Белый #FFFFFF для текста на темном фоне, светло-серый #D3D3D3 для фонов блоков.
+   Я рекомендую эту гамму, так как она передает силу и дисциплину: серый для стабильности, темно-желтый для энергии, бордовый для страсти и мощи. */
+
+html {
+    scroll-behavior: smooth; /* Плавная прокрутка для всех anchor links */
+}
+
+body {
+    margin: 0;
+    font-family: 'Oswald', sans-serif;
+    background-color: #f4f4f4;
+    color: #4A4A4A;
+    padding-top: 60px; /* Высота header, подкорректируй по измерению (F12 > Elements) */
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.1); /* Прозрачный фон */
+    backdrop-filter: blur(10px); /* Размытие для эффекта стекла */
+    z-index: 1000;
+    transition: background-color 0.3s ease;
+}
+
+header.scrolled {
+    background-color: rgba(74, 74, 74, 0.9); /* Темно-серый при скролле для лучшей видимости */
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 10px 20px;
+}
+
+.logo-section {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    height: 50px;
+    margin-right: 10px;
+}
+
+.text_nice {
+    font-size: 24px; /* Большой размер для заметности */
+    font-style: italic; /* Курсив для красоты и динамики */
+    color: #B8860B; /* Темно-желтый для акцента в твоей гамме */
+    line-height: 1.6; /* Улучшенная читаемость */
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3); /* Легкая тень для глубины */
+    margin: 10px 0; /* Отступы для воздуха */
+}
+
+.name-wrapper {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.club-main-name {
+    font-size: 32px; /* Крупные буквы, подкорректируй размер */
+    margin: 0;
+    color: #800020; /* Бордовый, как раньше */
+}
+
+.club-sub-name {
+    font-weight: lighter;
+    font-size: 16px; /* Мелкие буквы */
+    margin: 0;
+    color: #FFFFFF; /* Белый для видимости */
+}
+
+.club-name {
+    font-size: 24px;
+    color: #800020; /* Бордовый */
+    margin: 0;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #FFFFFF;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.nav-menu a:hover {
+    color: #B8860B; /* Темно-желтый */
+}
+
+.signup-btn {
+    background-color: #B8860B;
+    color: #FFFFFF;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 18px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.signup-btn:hover {
+    background-color: #ffbf00;
+    transform: scale(1.05);
+}
+
+.intro-section {
+    height: 100dvh;
+    background-image: url('../intro.jpg'); /* Предполагаю, что intro - это intro.jpg */
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    color: #FFFFFF;
+}
+
+.intro-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('../intro.jpg');
+    background-size: cover;
+    background-position: center;
+    filter: blur(5px);
+    opacity: 0.7;
+    z-index: 1;
+}
+
+.intro-content {
+    margin-bottom: 40px;
+    z-index: 2;
+}
+
+.intro-title {
+    font-size: 60px;
+    margin: 0;
+    color: #800020;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+.intro-subtitle {
+    font-size: 24px;
+    margin-top: 10px;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 1s ease, transform 1s ease;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.intro-boxes {
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    max-width: 1000px;
+    margin: 0 auto;
+    z-index: 2;
+    gap: 100px;
+}
+
+.left-box .text_nice {
+    font-size: 18px; /* Большой размер для заметности */
+    color: #FFFFFF; /* Белый для видимости */
+    line-height: 1.6; /* Улучшенная читаемость */
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3); /* Легкая тень для глубины */
+    font-weight: bold;
+    margin: 10px 0; /* Отступы для воздуха */
+}
+
+.left-box, .right-box {
+    width: 48%;
+    background-color: rgba(74, 74, 74, 0.8); /* Полупрозрачный серый */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease;
+}
+
+.left-box:hover, .right-box:hover {
+    transform: translateY(-5px);
+}
+
+.left-box h3, .right-box h3 {
+    color: #B8860B;
+    margin-bottom: 10px;
+}
+
+.left-box p {
+    font-size: 16px;
+}
+
+.right-box form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.right-box input, .right-box select {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #D3D3D3;
+    color: #4A4A4A;
+}
+
+.right-box button {
+    background-color: #800020;
+    color: #FFFFFF;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.right-box button:hover {
+    background-color: #660018;
+}
+
+/* Burger Menu Styles */
+.burger-menu {
+    display: none; /* Скрыто на десктопе */
+    flex-direction: column;
+    justify-content: space-around;
+    width: 30px;
+    height: 25px;
+    cursor: pointer;
+    z-index: 1001;
+}
+
+.burger-menu span {
+    width: 100%;
+    height: 4px;
+    background-color: #FFFFFF; /* Белый для видимости */
+    transition: all 0.3s ease;
+}
+
+.burger-menu.active span:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+}
+
+.burger-menu.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.burger-menu.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(7px, -8px);
+}
+
+/* Mobile Nav */
+.mobile-nav {
+    display: none; /* Скрыто по умолчанию */
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: rgba(74, 74, 74, 0.9); /* Темно-серый полупрозрачный */
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 0;
+    gap: 15px;
+    opacity: 0;
+    transform: translateY(-20px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    z-index: 999;
+}
+
+.mobile-nav.visible {
+    display: flex;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.mobile-nav a {
+    color: #FFFFFF;
+    font-size: 18px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.mobile-nav a:hover {
+    color: #B8860B;
+}
+
+/* Desktop Nav (для ясности) */
+.desktop-nav {
+    display: flex; /* Видно на десктопе */
+}
+
+/* Media Query для мобильных (<768px) */
+@media (max-width: 768px) {
+    .desktop-nav {
+        display: none; /* Скрываем горизонтальное меню */
+    }
+
+    .burger-menu {
+        display: flex; /* Показываем бургер */
+    }
+
+    .header-container {
+        display: flex;
+        justify-content: space-between; /* Равномерное распределение: слева logo, центр signup, справа burger */
+        align-items: center;
+    }
+
+    .logo-section {
+        order: 1; /* Слева */
+    }
+
+    .signup-btn {
+        order: 2; /* По центру */
+    }
+
+    .burger-menu {
+        order: 3; /* Справа */
+    }
+
+    /* Если logo слишком большое, уменьши размер на мобильных */
+    .logo {
+        height: 40px; /* Подкорректируй */
+    }
+
+    .club-main-name {
+        font-size: 24px; /* Уменьши для мобильных */
+    }
+
+    .club-sub-name {
+        font-size: 14px;
+    }
+
+    .intro-boxes {
+        flex-direction: column;
+        gap: 20px;
+        bottom: 20px;
+    }
+
+    .left-box, .right-box {
+        width: 90%; /* Чуть меньше для отступов слева/справа */
+        margin: 0 auto; /* Центрирование каждого блока */
+    }
+    body {
+        padding-top: 50px; /* Меньше для мобильных, если header сжимается */
+    }
+
+    .intro-boxes {
+        flex-direction: column;
+        gap: 20px;
+        width: 100%; /* Полная ширина для центрирования */
+        margin: 0 auto; /* Центр контейнера */
+        align-items: center; /* Горизонтальное центрирование блоков */
+        /* Удали bottom: 20px; если не нужно */
+    }
+    
+}

@@ -1,0 +1,142 @@
+/* Стили для подвала (footer) */
+.footer {
+    background-color: #4A4A4A; /* Темно-серый фон для подвала */
+    color: #FFFFFF; /* Белый текст */
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.footer .contacts-title {
+    color: #B8860B; /* Темно-желтый для заголовка */
+}
+
+.footer .contacts-address, .footer .contacts-phone {
+    color: #FFFFFF; /* Белый для текста */
+}
+
+.footer .contacts-social a {
+    color: #FFFFFF; /* Белые иконки */
+}
+
+.footer .contacts-social a:hover {
+    color: #B8860B;
+}
+
+.footer .map-link {
+    color: #B8860B;
+}
+
+.footer .map-link:hover {
+    color: #FFFFFF;
+}
+
+/* Пульсирующая кнопка и popup */
+.floating-social-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #B8860B; /* Темно-желтый */
+    color: #FFFFFF;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    animation: pulse 2s infinite; /* Пульсация */
+    transition: background-color 0.3s ease;
+    z-index: 1000;
+}
+
+.floating-social-btn:hover {
+    background-color: #800020; /* Бордовый на hover */
+}
+
+.call-btn {
+    background-color: #B8860B;
+    color: #FFFFFF;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-left: 10px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+.social-popup {
+    position: fixed;
+    bottom: 80px;
+    right: 20px;
+    background-color: #4A4A4A; /* Темно-серый фон, измени на #800020 для бордового */
+    border: 1px solid #B8860B; /* Темно-желтая граница для акцента */
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    padding: 20px 15px; /* Увеличил вертикально для колонны */
+    display: none;
+    flex-direction: column; /* Вертикально */
+    align-items: center;
+    gap: 15px; /* Расстояние между иконками в колонке */
+    z-index: 1000;
+    transition: opacity 0.5s ease, transform 0.5s ease; /* Плавная анимация */
+    opacity: 0;
+    transform: translateY(20px); /* Начальное положение ниже для выдвижения вверх */
+}
+
+.social-popup.visible {
+    display: flex;
+    opacity: 1;
+    transform: translateY(0); /* Выдвигается вверх к финальному положению */
+}
+
+.social-popup a {
+    color: #FFFFFF; /* Белый для иконок, измени на другой цвет */
+    transition: color 0.3s ease, transform 0.2s ease;
+    font-size: 28px;
+}
+
+.social-popup a:hover {
+    color: #B8860B; /* Темно-желтый на hover, или #800020 для бордового */
+    transform: scale(1.2); /* Легкий зум для динамики */
+}
+
+/* .social-popup a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #4A4A4A;
+    text-decoration: none;
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+
+.social-popup a:hover {
+    color: #B8860B;
+}
+
+.social-popup a i {
+    font-size: 24px;
+} */
+
+/* Для мобильных: уменьши размер кнопки */
+@media (max-width: 768px) {
+    .floating-social-btn {
+        width: 40px;
+        height: 40px;
+        font-size: 20px;
+    }
+
+    .social-popup {
+        bottom: 70px;
+        right: 10px;
+        padding: 10px;
+    }
+}

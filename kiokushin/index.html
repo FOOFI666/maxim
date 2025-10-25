@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Киокушин - Академия Единоборств</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/about.css">
+    <link rel="stylesheet" href="css/directions.css">
+    <link rel="stylesheet" href="css/coach.css">
+    <link rel="stylesheet" href="css/schedule.css">
+    <link rel="stylesheet" href="css/prices.css">
+    <link rel="stylesheet" href="css/reviews.css">
+    <link rel="stylesheet" href="css/contacts.css">
+</head>
+<body>
+<header>
+    <div class="header-container">
+        <div class="logo-section">
+            <img src="logo.svg" alt="Логотип" class="logo">
+            <div class="name-wrapper">
+                <h1 class="club-main-name">ФАЙТО</h1>
+                <p class="club-sub-name">центр боевых искусств</p>
+            </div>
+        </div>
+        <nav class="nav-menu desktop-nav">
+            <a href="#home" onclick="scrollToTop()">Главная</a>
+            <a href="#about">О нас</a>
+            <a href="#directions">Направления</a>
+            <a href="#trainers">Тренеры</a>
+            <a href="#schedule">Расписание</a>
+            <a href="#prices">Цены</a>
+            <a href="#contacts">Контакты</a>
+            <a href="#reviews">Отзывы</a> <!-- Если есть отзывы, добавь -->
+        </nav>
+        <button class="signup-btn">Записаться</button>
+        <div class="burger-menu" onclick="toggleMobileMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+    <nav class="nav-menu mobile-nav">
+        <a href="#home">Главная</a>
+        <a href="#about">О нас</a>
+        <a href="#directions">Направления</a>
+        <a href="#trainers">Тренеры</a>
+        <a href="#schedule">Расписание</a>
+        <a href="#prices">Цены</a>
+        <a href="#contacts">Контакты</a>
+        <a href="#reviews">Отзывы</a> <!-- Если есть отзывы, добавь -->
+    </nav>
+</header>
+
+    <section id="intro" class="intro-section">
+        <div class="intro-content">
+            <h2 class="intro-title fade-in">Дисциплина. Сила. Победа.</h2>
+            <p class="intro-subtitle fade-in">Присоединяйся к лучшей академии единоборств и раскрой свой потенциал!</p>
+        </div>
+        <div class="intro-boxes">
+            <div class="left-box">
+                <h3>Становись сильнее каждый день</h3>
+                <p class="text_nice">В нашей академии ты найдешь не только тренировки, но и путь к самосовершенствованию. Дисциплина, сила и воля к победе – вот что делает нас лучшими.</p>
+            </div>
+            <div class="right-box">
+                <h3>Запись на первую тренировку</h3>
+                <form>
+                    <input type="text" placeholder="Ваше имя">
+                    <input type="email" placeholder="Email">
+                    <input type="tel" placeholder="Телефон">
+                    <select>
+                        <option>Выберите направление</option>
+                        <option>Киокушин</option>
+                        <option>Джиу-джитсу</option>
+                        <option>Бокс</option>
+                    </select>
+                    <button type="submit">Записаться</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+
+<section id="trainers" class="trainers-section">
+    <div class="trainers-container">
+        <h2 class="trainers-title">Тренеры</h2>
+        <div class="trainers-cards">
+            <div class="trainer-card">
+                <img src="maxim.JPG" alt="Иванов Максим Алексеевич" class="trainer-photo">
+                <h3 class="trainer-name">Иванов Максим Алексеевич</h3>
+                <p class="trainer-role">(тренер по киокушинкай карате, 2 дан)</p>
+                <p class="trainer-info"><strong>Образование:</strong> высшее (МГПУ, физическая культура)</p>
+                <p class="trainer-info"><strong>Тренерский стаж:</strong> 10 лет - ученики являются чемпионами региональных и всероссийских соревнований</p>
+                <p class="trainer-info"><strong>Достижения:</strong> многократный чемпион Москвы, России и кубка Великобритании</p>
+                <blockquote class="trainer-quote">«Работа с детьми – для меня значит очень много. Каждое занятие я стараюсь делать для них интересным и полезным. Считаю, что тренер – это, в первую очередь, наставник, который помогает ребенку раскрыть его потенциал»</blockquote>
+            </div>
+            <div class="trainer-card">
+                <img src="veronika.PNG" alt="Ласкина Вероника Викторовна" class="trainer-photo">
+                <h3 class="trainer-name">Ласкина Вероника Викторовна</h3>
+                <p class="trainer-role">(тренер по киокушинкай карате, 2 кю)</p>
+                <p class="trainer-info"><strong>Образование:</strong> высшее (МГПУ)</p>
+                <p class="trainer-info"><strong>Тренерский стаж:</strong> 5 лет</p>
+                <p class="trainer-info"><strong>Достижения:</strong> чемпионка мира, призер Европы, многократная чемпионка Москвы и России по ашихара-карате</p>
+                <blockquote class="trainer-quote">«Спортивные достижения и кубки – это лишь внешнее отражение той внутренней работы, которую проделывает каждый наш ученик. Мы гордимся не титулами, а людьми, которые выходят за пределы нашего зала: сильными, уверенными, дисциплинированными»</blockquote>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section id="directions" class="directions-section">
+    <div class="directions-container">
+        <h2 class="directions-title">Направления</h2>
+        <div class="directions-cards">
+            <div class="direction-card">
+                <div class="image-container" style="background-image: url('https://karate.com/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2F4jrjxv6ydu11%2F3pM9p8oWlQYf2LGycIVkQE%2Fb437f13aaafdc1654f6642c820cdc590%2F1618321446674_963174400_1613150586260_813943528_bouderbane-vs-quirino-karate-combat-hollywood.jpg%3Ffm%3Dwebp&w=3840&q=75');">
+                    <h3 class="direction-name">КИОКУШИНКАЙ КАРАТЭ</h3>
+                </div>
+                <p class="direction-desc">Стиль полного контакта, основанный Масутацу Оямой. Фокус на силе, выносливости и реальном спарринге без защиты для воспитания непоколебимого духа.</p>
+            </div>
+            <div class="direction-card">
+                <div class="image-container" style="background-image: url('https://thumbs.dreamstime.com/b/two-young-men-kimono-fighting-ashihara-karate-their-training-gym-60101318.jpg');">
+                    <h3 class="direction-name">АСИХАРА КАРАТЭ</h3>
+                </div>
+                <p class="direction-desc">Современный стиль полного контакта от Хидэюки Асихары. Уделяет внимание 'сабаки' — уклонению, маневру и мгновенным контратакам для эффективной самообороны.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+ <!-- Другие блоки можно добавить позже -->
+     <section id="about" class="about-section">
+    <div class="about-container">
+        <h2 class="about-title">О нас</h2>
+        <p>Академия единоборств «ФАЙТО» – это больше, чем просто спортивная секция. Это команда единомышленников, которые выбрали путь работы над собой. Здесь мы воспитываем в учениках не только крепкое тело, но и сильный непоколебимый дух, стремление к постоянному росту и умение осваивать новое.</p>
+        <p>Наше кредо – гармоничное развитие личности через философию и практику боевых искусств.</p>
+        <p>Мы верим, что главные победы – это победы над своими слабостями. Поэтому наша цель – овладеть искусством побеждать – прежде всего, самих себя.</p>
+        <p>Навыки, полученные на татами — дисциплина, целеустремленность и умение концентрироваться — помогут вашему ребенку добиваться высоких результатов не только в зале, но и в учебе, и в любой жизненной ситуации.</p>
+        <div class="gallery-slider">
+            <div class="gallery-track">
+                <img src="9.jpg" alt="Тренировка в зале" class="gallery-img">
+                <img src="7.jpg" alt="Дети на матах" class="gallery-img">
+                <img src="4.jpg" alt="Удары на тренировке" class="gallery-img">
+                <img src="8.jpg" alt="Группа каратистов" class="gallery-img">
+                <img src="5.jpg" alt="Турнир по карате" class="gallery-img">
+                <img src="3.jpg" alt="Мастер-класс" class="gallery-img">
+                <img src="10.jpg" alt="Разминка" class="gallery-img">
+                <img src="6.jpg" alt="Спарринг" class="gallery-img">
+                <img src="11.jpg" alt="Победа на соревнованиях" class="gallery-img">
+                <img src="12.jpg" alt="Команда ФАЙТО" class="gallery-img">
+                <img src="16.jpg" alt="Техника удара" class="gallery-img">
+                <img src="14.jpg" alt="Групповые занятия" class="gallery-img">
+                <img src="2.jpg" alt="Присвоение пояса" class="gallery-img">
+                <img src="15.jpg" alt="Дети в кимоно" class="gallery-img">
+                <img src="1.jpg" alt="Атмосфера зала" class="gallery-img">
+                <img src="17.jpg" alt="Атмосфера зала" class="gallery-img">
+                <img src="18.jpg" alt="Атмосфера зала" class="gallery-img">
+                <img src="19.jpg" alt="Атмосфера зала" class="gallery-img">
+            </div>
+            <button class="gallery-prev">&#10094;</button> <!-- Стрелка влево -->
+            <button class="gallery-next">&#10095;</button> <!-- Стрелка вправо -->
+        </div>
+        
+        <h3 class="about-subtitle">Мы предлагаем:</h3>
+        <ul class="about-list">
+            <li>Развитие физических качеств: силы, выносливости, координации, гибкости</li>
+            <li>Возможность участвовать в турнирах различного уровня</li>
+            <li>Присвоение поясов и разрядов</li>
+            <li>Воспитание характера</li>
+            <li>Развитие осознанности и взвешенности в принятии решений</li>
+            <li>Формирование уверенности в себе</li>
+            <li>Позитивное окружение верных друзей и сильных наставниках</li>
+            <li>Интересный и активный досуг</li>
+        </ul>
+        <p class="about-call">Приводите ребенка в «ФАЙТО» и подарите ему путевку в уверенное будущее!</p>
+    </div>
+</section>
+
+
+<section id="schedule" class="schedule-section">
+    <div class="schedule-container">
+        <h2 class="schedule-title">Расписание</h2>
+        <table class="schedule-table">
+            <thead>
+                <tr>
+                    <th>Время</th>
+                    <th>Понедельник</th>
+                    <th>Среда</th>
+                    <th>Пятница</th>
+                    <th>Суббота</th>
+                    <th>Воскресенье</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>12:00-14:00</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td>Сборная команда</td>
+                    <td>Персональные тренировки</td>
+                </tr>
+                <tr>
+                    <td>14:00-15:00</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td>Дополнительные занятия</td>
+                    <td>Персональные тренировки</td>
+                </tr>
+                <tr>
+                    <td>15:00-16:00</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td>Дополнительные занятия</td>
+                    <td>Персональные тренировки</td>
+                </tr>
+                <tr>
+                    <td>15:30-16:30</td>
+                    <td>1ая младшая группа</td>
+                    <td>1ая младшая группа</td>
+                    <td>1ая младшая группа</td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>16:00-17:00</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td>Дополнительные занятия</td>
+                    <td>Персональные тренировки</td>
+                </tr>
+                <tr>
+                    <td>16:30-17:30</td>
+                    <td>2ая младшая группа</td>
+                    <td>2ая младшая группа</td>
+                    <td>2ая младшая группа</td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>17:00-18:00</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td>Дополнительные занятия</td>
+                    <td>Персональные тренировки</td>
+                </tr>
+                <tr>
+                    <td>17:30-19:00</td>
+                    <td>1ая средняя группа</td>
+                    <td>1ая средняя группа</td>
+                    <td>1ая средняя группа</td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>18:00-19:00</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td>Дополнительные занятия</td>
+                    <td>Персональные тренировки</td>
+                </tr>
+                <tr>
+                    <td>19:00-20:00</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td>Дополнительные занятия</td>
+                    <td>Персональные тренировки</td>
+                </tr>
+                <tr>
+                    <td>19:00-20:30</td>
+                    <td>2ая средняя группа</td>
+                    <td>2ая средняя группа</td>
+                    <td>2ая средняя группа</td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>20:30-22:00</td>
+                    <td>1ая взрослая группа</td>
+                    <td>1ая взрослая группа</td>
+                    <td>1ая взрослая группа</td>
+                    <td></td>
+                    <td></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+
+
+<section id="prices" class="prices-section">
+    <div class="prices-container">
+        <h2 class="prices-title">Цены</h2>
+        <div class="prices-cards">
+            <div class="price-card">
+                <div class="card-header">
+                    <i class="fas fa-child"></i> <!-- Иконка для детей (Font Awesome) -->
+                    <h3>Для детей</h3>
+                </div>
+                <ul class="prices-list">
+                    <li><span class="price-highlight">7000 р</span> - Абонемент на 8 занятий в месяц (2 раза в неделю)</li>
+                    <li><span class="price-highlight">9000 р</span> - Абонемент "сборная" (3 раза в неделю)</li>
+                    <li><span class="price-highlight">6000 р</span> - Семейный (семьи, у которых занимается 2 спортсмена и больше 2 раза в неделю) за каждый абонемент</li>
+                    <li><span class="price-highlight">6000 р</span> - Льготный (многодетные, матери-одиночки)</li>
+                    <li><span class="price-highlight">800 р</span> - Дополнительное занятие (при наличии абонемента)</li>
+                    <li><span class="price-highlight">1000 р</span> - Занятие в группе (при отсутствии абонемента)</li>
+                    <li><span class="price-highlight">2000 р</span> - Индивидуальная тренировка</li>
+                </ul>
+                <button class="signup-btn">Записаться</button>
+            </div>
+            <div class="price-card">
+                <div class="card-header">
+                    <i class="fas fa-user"></i> <!-- Иконка для взрослых -->
+                    <h3>Для взрослых</h3>
+                </div>
+                <ul class="prices-list">
+                    <li><span class="price-highlight">9000 р</span> - Абонемент (18+) Киокушинкай карате на 8 занятий в месяц (2 раза в неделю)</li>
+                </ul>
+                <button class="signup-btn">Записаться</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Добавь эту секцию после блока "Направления" или где логично в index.html -->
+<section id="reviews" class="reviews-section">
+    <div class="reviews-container">
+        <h2 class="reviews-title">Отзывы</h2>
+        <div class="reviews-slider">
+            <div class="reviews-track">
+                <div class="review-card">
+                    <div class="review-header">
+                        <i class="fas fa-user-circle review-icon"></i>
+                        <h3 class="review-name">Кристина Агапова</h3>
+                    </div>
+                    <p class="review-text">Хочу выразить огромную благодарность нашему прекрасному тренеру Максиму Алексеевичу за внимательное отношение и профессионализм. Он помог моему сыну стать сильнее и увереннее в себе. Благодаря тренировкам ребенок стал более послушным и дисциплинированным. Рекомендую на 100% 👍</p>
+                    <div class="review-stars">★★★★★</div>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <i class="fas fa-user-circle review-icon"></i>
+                        <h3 class="review-name">Александр Кытин</h3>
+                    </div>
+                    <p class="review-text">За время занятий из робкой 6 летней девочки дочь превратилась в уверенную в себе спортсменку, занимающую призовые места на соревнованиях, не боящуюся постоять за себя и своих друзей. Также заметил улучшение в учебе, стала более уверенно вести себя со сверстниками, легко находить новых друзей 😇</p>
+                    <div class="review-stars">★★★★★</div>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <i class="fas fa-user-circle review-icon"></i>
+                        <h3 class="review-name">Юлия Савченкова</h3>
+                    </div>
+                    <p class="review-text">Сын в восторге и от занятий, и от подхода тренера. Каждый раз с радостью бежит на тренировку. Видим результат, поставленную технику, которая с каждым занятием становится все лучше. Большое спасибо! 🙏</p>
+                    <div class="review-stars">★★★★★</div>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <i class="fas fa-user-circle review-icon"></i>
+                        <h3 class="review-name">Николай Спиридонов</h3>
+                    </div>
+                    <p class="review-text">Мы давно занимаемся карате у Максима Алексеевича, и я хочу выразить огромную благодарность за его профессионализм и подход к работе. Он не только учит детей технике и приемам, но и помогает им развивать уверенность в себе. Грамотно направляет и поддерживает каждого ученика, объясняя, как правильно действовать и атаковать. Особенно важно, что он нашел индивидуальный подход к моему сыну, что делает занятия еще более эффективными. Мне нравится, что в клубе царит атмосфера единства и поддержки: ребята и тренер — одна команда. Это создает отличные условия для роста и развития. Также удобно, что клуб расположен в доступном месте. Спасибо Максиму Алексеевичу за его труд и вклад в развитие наших детей!</p>
+                    <div class="review-stars">★★★★★</div>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <i class="fas fa-user-circle review-icon"></i>
+                        <h3 class="review-name">Александра Латышева</h3>
+                    </div>
+                    <p class="review-text">Максим отличный тренер, который болеет своим делом, но главное - его отношение к детям. Строгий, но справедливый и очень переживающий за каждого. Таким и должен быть наставник! А новый зал просто огонь 😎</p>
+                    <div class="review-stars">★★★★★</div>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <i class="fas fa-user-circle review-icon"></i>
+                        <h3 class="review-name">Мария Маркелова</h3>
+                    </div>
+                    <p class="review-text">Я всегда мечтала, чтобы моя дочь росла сильной. Карате дало ей не просто силу, а нечто большее: уверенность, целеустремленность и настоящих друзей. Это было лучшее решение – привести ребенка в вашу секцию ❤️</p>
+                    <div class="review-stars">★★★★★</div>
+                </div>
+            </div>
+            <button class="reviews-prev">&#10094;</button>
+            <button class="reviews-next">&#10095;</button>
+        </div>
+    </div>
+</section>
+
+
+<footer id="contacts" class="contacts-section footer">  <!-- Добавь класс footer для стилей подвала -->
+    <div class="contacts-container">
+        <h2 class="contacts-title">Контакты</h2>
+        <div class="contacts-info">
+            <p class="contacts-address"><strong>Адрес:</strong> г. Москва, ул. Новочеркасский бульвар, д.13</p>
+            <div class="contacts-map">
+                <iframe src="https://yandex.ru/map-widget/v1/?ll=37.747503%2C55.688522&z=17" width="100%" height="400" frameborder="0" allowfullscreen="true"></iframe>
+                <a href="https://yandex.ru/maps/?text=Москва%2C+Новочеркасский+бульвар%2C+13" target="_blank" class="map-link">Открыть в Яндекс.Картах</a>
+            </div>
+            <p class="contacts-phone"><strong>Телефон:</strong> +7 (495) 123-45-67 <button class="call-btn" onclick="openModal()">Заказать звонок</button></p>
+            <div class="contacts-social">
+                <a href="https://wa.me/yourwhatsapp" target="_blank"><i class="fab fa-whatsapp"></i></a>  <!-- Добавил WhatsApp -->
+                <a href="https://t.me/yourclub" target="_blank"><i class="fab fa-telegram"></i></a>
+                <a href="https://vk.com/yourclub" target="_blank"><i class="fab fa-vk"></i></a>
+            </div>
+        </div>
+    </div>
+    <!-- Модальное окно для звонка (оставь как есть) -->
+    <div id="callModal" class="modal">...</div>  <!-- Предыдущий код модала -->
+</footer>
+
+<!-- Пульсирующая кнопка с popup соцсетей (добавь в конец body) -->
+<div class="floating-social-btn" onclick="toggleSocialPopup()">
+    <i class="fas fa-share-alt"></i>  <!-- Иконка кнопки, или замени на другую -->
+</div>
+<div id="socialPopup" class="social-popup">
+    <a href="https://wa.me/yourwhatsapp" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    <a href="https://t.me/yourclub" target="_blank"><i class="fab fa-telegram"></i></a>
+    <a href="https://vk.com/yourclub" target="_blank"><i class="fab fa-vk"></i></a>
+</div>
+
+
+    <script src="js/script.js"></script>
+    <script src="js/new.js"></script>
+    <script src="js/about.js"></script>
+    <script src="js/directions.js"></script>
+    <script src="js/coach.js"></script>
+    <script src="js/schedule.js"></script>
+    <script src="js/prices.js"></script>
+    <script src="js/reviews.js"></script>
+    <script src="js/contacts.js"></script>
+</body>
+</html>

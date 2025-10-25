@@ -1,0 +1,74 @@
+.schedule-section {
+    background-color: #f4f4f4; /* Светло-серый фон */
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.schedule-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.schedule-title {
+    font-size: 48px;
+    color: #800020; /* Бордовый */
+    margin-bottom: 40px;
+    position: relative;
+}
+
+.schedule-title::after {
+    content: '';
+    display: block;
+    width: 100px;
+    height: 4px;
+    background-color: #B8860B; /* Темно-желтый подчеркивание */
+    margin: 10px auto 0;
+}
+
+.schedule-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0 auto;
+    background-color: #FFFFFF;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    overflow-x: auto; /* Для responsive на мобильных */
+}
+
+.schedule-table th, .schedule-table td {
+    border: 1px solid #D3D3D3; /* Светло-серая граница */
+    padding: 15px;
+    text-align: center;
+    font-size: 16px;
+    color: #4A4A4A;
+}
+
+.schedule-table th {
+    background-color: #4A4A4A; /* Темно-серый для заголовков */
+    color: #FFFFFF;
+    font-weight: bold;
+}
+
+.schedule-table tr:nth-child(even) {
+    background-color: #f9f9f9; /* Чередование для читаемости */
+}
+
+.schedule-table tr:hover {
+    background-color: #e0e0e0; /* Hover для динамики */
+    transition: background-color 0.3s ease;
+}
+
+.schedule-table td:empty {
+    background-color: #f4f4f4; /* Серый для пустых ячеек */
+}
+
+/* Для мобильных: горизонтальная прокрутка */
+@media (max-width: 768px) {
+    .schedule-table {
+        display: block;
+        overflow-x: auto;
+    }
+
+    .schedule-title {
+        font-size: 36px;
+    }
+}
